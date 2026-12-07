@@ -8,3 +8,11 @@ updates:
       default-days: 7
       exclude:
         - "@slack/*"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 7
+      exclude:
+        - "slackapi/*"
